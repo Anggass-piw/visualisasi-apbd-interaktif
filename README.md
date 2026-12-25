@@ -1,6 +1,12 @@
 # visualisasi-apbd-interaktif
 
+![Language](https://img.shields.io/badge/Language-HTML-E34F26?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Ekonomi%20%26%20UMKM-EC4899?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Visualisasi APBD interaktif: parser/validasi ringkasan APBD, treemap subkategori, diagram Sankey pendapatan-belanja (Plotly), dan dashboard Flask.
+
+![Preview visualisasi-apbd-interaktif](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -38,3 +44,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
